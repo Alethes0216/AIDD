@@ -1,0 +1,43 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and local tool state
+.vscode/
+.idea/
+.codex/
+.agents/
+
+# Runtime outputs
+data/
+tmp/
+results/
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
